@@ -1,0 +1,17 @@
+# Local Environment Configurations (Private Keys)
+.env
+
+# Local Database & Vector Files (Generated at Runtime)
+*.db
+*.sqlite
+chroma_data/
+postgres_data/
+
+# Python Virtual Environments & Caches
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Exclude local test harnesses and development script files
+test_agent.py
